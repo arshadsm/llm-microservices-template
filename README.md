@@ -61,7 +61,7 @@ Client (React / Mobile / API Consumer)
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/arshadshaikk/llm-microservices-template
+git clone https://github.com/arshadsm/llm-microservices-template
 cd llm-microservices-template
 
 cp .env.example .env
@@ -180,4 +180,4 @@ kubectl get pods -n llm-platform
 ## 👤 Author
 
 **Arshad Shaik** — Senior Python / GenAI Developer  
-📧 arshadshaikk01@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/arshadshaikk)
+📧 arshadshaikk01@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/arshads01)
